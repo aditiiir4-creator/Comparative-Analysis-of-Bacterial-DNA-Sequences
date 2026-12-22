@@ -1,0 +1,6 @@
+,E. coli,S. enterica,P. aeruginosa,B. subtilis,S. aureus
+E. coli,100.0,96.69,85.35,77.37,77.64
+S. enterica,96.69,100.0,84.75,77.44,77.68
+P. aeruginosa,85.35,84.75,100.0,78.93,78.08
+B. subtilis,77.37,77.44,78.93,100.0,91.9
+S. aureus,77.64,77.68,78.08,91.9,100.0
